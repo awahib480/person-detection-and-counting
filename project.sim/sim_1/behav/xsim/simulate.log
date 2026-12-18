@@ -1,0 +1,13 @@
+Vivado Simulator 2018.2
+Time resolution is 1 ps
+PASS: Initial occupancy is zero
+PASS: Initial occupancy is zero
+PASS: Initial occupancy is zero
+PASS: Valid entry increased occupancy to 1
+PASS: Valid exit decreased occupancy to 0
+PASS: Incomplete entry rejected
+PASS: Incomplete exit rejected
+--------------------------------
+ALL TOP MODULE TESTS PASSED!
+--------------------------------
+$finish called at time : 12000656 ns : File "C:/Users/Tesla Laptops/vivado/DSD_CEP/DSD_CEP.srcs/sim_1/new/top_module_tb.v" Line 145

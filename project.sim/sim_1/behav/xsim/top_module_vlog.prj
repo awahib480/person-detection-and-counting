@@ -1,0 +1,15 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../DSD_CEP.srcs/sources_1/new/movement_fsm.v" \
+"../../../../DSD_CEP.srcs/sources_1/new/occupancy_counter.v" \
+"../../../../DSD_CEP.srcs/sources_1/new/sensor_filter.v" \
+"../../../../DSD_CEP.srcs/sources_1/new/sensor_sync.v" \
+"../../../../DSD_CEP.srcs/sources_1/new/seven_segment.v" \
+"../../../../DSD_CEP.srcs/sources_1/new/timeout_timer.v" \
+"../../../../DSD_CEP.srcs/sources_1/new/top_module.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

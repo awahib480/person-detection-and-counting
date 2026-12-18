@@ -1,0 +1,30 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Tesla Laptops/vivado/DSD_CEP/DSD_CEP.srcs/sources_1/new/movement_fsm.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module movement_fsm
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Tesla Laptops/vivado/DSD_CEP/DSD_CEP.srcs/sources_1/new/occupancy_counter.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module occupancy_counter
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Tesla Laptops/vivado/DSD_CEP/DSD_CEP.srcs/sources_1/new/sensor_filter.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sensor_filter
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Tesla Laptops/vivado/DSD_CEP/DSD_CEP.srcs/sources_1/new/sensor_sync.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sensor_sync
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Tesla Laptops/vivado/DSD_CEP/DSD_CEP.srcs/sources_1/new/seven_segment.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module seven_segment
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Tesla Laptops/vivado/DSD_CEP/DSD_CEP.srcs/sources_1/new/timeout_timer.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module timeout_timer
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Tesla Laptops/vivado/DSD_CEP/DSD_CEP.srcs/sources_1/new/top_module.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module top_module
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Tesla Laptops/vivado/DSD_CEP/DSD_CEP.srcs/sources_1/new/sensor_filter_test_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sensor_filter_test_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Tesla Laptops/vivado/DSD_CEP/DSD_CEP.srcs/sim_1/new/movement_fsm_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module movement_fsm_tb
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Tesla Laptops/vivado/DSD_CEP/DSD_CEP.srcs/sim_1/new/timeout_timer_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module timeout_timer_tb
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Tesla Laptops/vivado/DSD_CEP/DSD_CEP.srcs/sim_1/new/sensor_filter_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sensor_filter_tb
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Tesla Laptops/vivado/DSD_CEP/DSD_CEP.srcs/sim_1/new/sensor_sync_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sensor_sync_tb
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Tesla Laptops/vivado/DSD_CEP/DSD_CEP.srcs/sim_1/new/occupancy_counter_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module occupancy_counter_tb
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Tesla Laptops/vivado/DSD_CEP/DSD_CEP.srcs/sim_1/new/seven_segment_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module seven_segment_tb
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Tesla Laptops/vivado/DSD_CEP/DSD_CEP.srcs/sim_1/new/top_module_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module top_module_tb
